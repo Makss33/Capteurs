@@ -1,0 +1,22 @@
+{
+  "name": "Capteurs Mobile",
+  "short_name": "Capteurs",
+  "description": "Application de démo capteurs navigateur",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1a2e",
+  "theme_color": "#e94560",
+  "icons": [
+    {
+      "src": "https://placeholder.pics/svg/192/FF5353-FF4444/797979-FFFFFF",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://placeholder.pics/svg/512/FFD66D-B6FF77/797979-FFFFFF",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

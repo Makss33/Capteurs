@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capteurs Mobile</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#e94560">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <h1>Dashboard Capteurs</h1>
+
+  <section>
+    <h2>📍 GPS</h2>
+    <div>Latitude : <span id="latitude">-</span></div>
+    <div>Longitude : <span id="longitude">-</span></div>
+    <div>Précision : <span id="precision">-</span></div>
+    <div id="gps-error" class="error"></div>
+  </section>
+
+  <section>
+    <h2>🧭 Boussole</h2>
+    <div id="compass">
+      <div id="arrow"></div>
+    </div>
+    <div>Cap (alpha) : <span id="alpha">-</span></div>
+    <div id="compass-error" class="error"></div>
+  </section>
+
+  <section>
+    <h2>📱 Accéléromètre</h2>
+    <div>X : <span id="acc-x">-</span></div>
+    <div>Y : <span id="acc-y">-</span></div>
+    <div>Z : <span id="acc-z">-</span></div>
+    <div id="motion-error" class="error"></div>
+  </section>
+
+  <section>
+    <h2>📷 Caméra</h2>
+    <button id="camera-btn">Activer caméra</button>
+    <video id="video" autoplay playsinline></video>
+    <div id="camera-error" class="error"></div>
+  </section>
+
+  <script type="module" src="./App.js"></script>
+</body>
+</html>
+
+
